@@ -1,0 +1,7 @@
+noiseprotocol>=0.3
+protobuf>=4.0
+
+[dev]
+pytest>=8.0
+pytest-asyncio>=0.23
+grpcio-tools>=1.60
